@@ -425,6 +425,7 @@
     <path d="M 405.988,133.558 C 393.692,133.117 383.355,142.74 382.915,155.036 C 382.474,167.332 392.097,177.669 404.393,178.108 C 416.689,178.55 427.026,168.927 427.465,156.63 C 427.907,144.336 418.283,133.998 405.988,133.558 Z M 421.675,156.423 C 421.35,165.523 413.699,172.646 404.599,172.319 C 395.501,171.993 388.378,164.343 388.703,155.242 C 389.03,146.143 396.681,139.021 405.781,139.347 C 414.881,139.673 422.003,147.325 421.675,156.423 Z" fill="#0039dd" stroke="none" marker-start="none" marker-end="none"/>
    </g>
    <g id="Group_20" stroke-linejoin="round" stroke="none" stroke-width="0.264" fill="#00caff">
+
     <mask id="TranspMask_6">
      <rect x="-10%" y="-10%" width="120%" height="120%" fill="#929292" stroke="none"/>
     </mask>
@@ -451,9 +452,9 @@
    </g>
    <g id="Group_27" stroke-linejoin="round" stroke="none" stroke-width="0.264" fill="#00caff">
 	
-     <!-- Manual addition for animation -->
-	 <set id="led1" attributeName="display" to="none" begin="0s;led2.begin+0.2s" />
-	 <set attributeName="display" to="inline" begin="led1.begin+0.4s" />
+    <!-- Manual addition for animation -->
+	  <set id="led1" attributeName="display" to="inline" begin="5s;led2.begin+0.2s" />
+	  <set attributeName="display" to="none" begin="0s;led1.begin+0.6s" />
   
     <mask id="TranspMask_7">
      <rect x="-10%" y="-10%" width="120%" height="120%" fill="#929292" stroke="none"/>
@@ -471,9 +472,9 @@
    </g>
    <g id="Group_29" stroke-linejoin="round" stroke="none" stroke-width="0.264" fill="#00caff">
 	
-     <!-- Manual addition for animation -->
-	 <set id="led2" attributeName="display" to="none" begin="led3.begin+0.2s" />
-	 <set attributeName="display" to="inline" begin="led2.begin+0.4s" />
+    <!-- Manual addition for animation -->
+	  <set id="led2" attributeName="display" to="inline" begin="led3.begin+0.2s" />
+	  <set attributeName="display" to="none" begin="0s;led2.begin+0.6s" />
 	 
     <mask id="TranspMask_8">
      <rect x="-10%" y="-10%" width="120%" height="120%" fill="#929292" stroke="none"/>
@@ -491,9 +492,9 @@
    </g>
    <g id="Group_31" stroke-linejoin="round" stroke="none" stroke-width="0.264" fill="#00caff">
 	
-     <!-- Manual addition for animation -->
-	 <set id="led3" attributeName="display" to="none" begin="led4.begin+0.2s" />
-	 <set attributeName="display" to="inline" begin="led3.begin+0.4s" />
+    <!-- Manual addition for animation -->
+	  <set id="led3" attributeName="display" to="inline" begin="led4.begin+0.2s" />
+	  <set attributeName="display" to="none" begin="0s;led3.begin+0.6s" />
 	 
     <mask id="TranspMask_9">
      <rect x="-10%" y="-10%" width="120%" height="120%" fill="#929292" stroke="none"/>
@@ -511,9 +512,9 @@
    </g>
    <g id="Group_33" stroke-linejoin="round" stroke="none" stroke-width="0.264" fill="#00caff">
 	
-     <!-- Manual addition for animation -->
-	 <set id="led4" attributeName="display" to="none" begin="led5.begin+0.2s" />
-	 <set attributeName="display" to="inline" begin="led4.begin+0.4s" />
+    <!-- Manual addition for animation -->
+	  <set id="led4" attributeName="display" to="inline" begin="led5.begin+0.2s" />
+	  <set attributeName="display" to="none" begin="0s;led4.begin+0.6s" />
 	 
     <mask id="TranspMask_10">
      <rect x="-10%" y="-10%" width="120%" height="120%" fill="#929292" stroke="none"/>
@@ -531,9 +532,9 @@
    </g>
    <g id="Group_35" stroke-linejoin="round" stroke="none" stroke-width="0.264" fill="#00caff">
 	
-     <!-- Manual addition for animation -->
-	 <set id="led5" attributeName="display" to="none" begin="led1.begin+0.2s" />
-	 <set attributeName="display" to="inline" begin="led5.begin+0.4s" />
+    <!-- Manual addition for animation -->
+	  <set id="led5" attributeName="display" to="inline" begin="led1.begin+0.2s" />
+	  <set attributeName="display" to="none" begin="0s;led5.begin+0.6s" />
 	 
     <mask id="TranspMask_11">
      <rect x="-10%" y="-10%" width="120%" height="120%" fill="#929292" stroke="none"/>
